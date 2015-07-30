@@ -5,3 +5,4 @@ Configuration class.
 Seed Method
 
 3.  How do you make sure you don't add the data twice?
+By using x => x.Id, we make sure that we add the data twice
