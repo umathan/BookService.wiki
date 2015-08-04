@@ -2,9 +2,9 @@
 The SELECT statement converts book entities into Data Transfer Objects (DTO).
 
 2.  What does the Reference() method do?
-Loads the book and the author details.
-When reference method is used, it loads the book data along with the author that is referenced in the book table.  
+Loads the book details and retrieves the author details through a reference handle.
+
 
 3.  What does the Include() method do?
 
-Include Method will retrieve the existing data.  Here when we select a book, it retrieves the book data in addition to the already existing author data.
+When data is loaded by Eager Loading method, all the data are added to the database.  With Include Method, the already loaded data for Author will be retrieved.
